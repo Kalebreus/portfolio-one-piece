@@ -1,6 +1,12 @@
 # Portfólio One Piece — Jônatas José
 
-Portfólio pessoal responsivo com identidade visual inspirada em One Piece. O conteúdo preserva os links profissionais já usados no portfólio e destaca projetos públicos do GitHub.
+Portfólio pessoal responsivo com identidade visual inspirada em One Piece. O conteúdo preserva os links profissionais já usados no portfólio e apresenta os sites publicados por Jônatas.
+
+## Vitrine de sites
+
+A seção `#projetos` reúne os sites publicados. Cada cartão abre o projeto em outra aba. Os filtros e o botão para ver todos os sites usam `src/js/projetos.js`. Sem JavaScript, todos os cartões ficam visíveis.
+
+Para incluir um site, duplique um link `.project-card` no `index.html`, ajuste o título, a descrição, a categoria e o endereço. Salve uma captura em WebP de 840 × 525 pixels em `src/img/projetos/` e atualize o caminho da imagem. A contagem é automática.
 
 ## Tecnologias
 
